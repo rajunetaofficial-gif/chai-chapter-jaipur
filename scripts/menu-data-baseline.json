@@ -1,0 +1,536 @@
+[
+  {
+    "id": "chai-specials",
+    "name": "Chai Chapter Specials",
+    "items": [
+      {
+        "id": "chai-specials-cutting-chai",
+        "name": "Cutting Chai",
+        "price": 25,
+        "featured": false
+      },
+      {
+        "id": "chai-specials-kullad-chai",
+        "name": "Kullad Chai",
+        "price": 15,
+        "featured": false
+      },
+      {
+        "id": "chai-specials-adrak-chai",
+        "name": "Adrak Chai",
+        "price": 20,
+        "featured": false
+      },
+      {
+        "id": "chai-specials-masala-chai",
+        "name": "Masala Chai",
+        "price": 30,
+        "featured": true
+      },
+      {
+        "id": "chai-specials-ice-tea",
+        "name": "Ice Tea",
+        "price": 45,
+        "featured": false
+      },
+      {
+        "id": "chai-specials-lemon-tea",
+        "name": "Lemon Tea",
+        "price": 55,
+        "featured": false
+      },
+      {
+        "id": "chai-specials-classic-ice-tea",
+        "name": "Classic Ice Tea",
+        "price": 65,
+        "featured": false
+      },
+      {
+        "id": "chai-specials-5-in-1-special-chai",
+        "name": "5 In 1 Special Chai",
+        "price": 150,
+        "featured": false
+      }
+    ]
+  },
+  {
+    "id": "cold-coffee",
+    "name": "Cold Coffee",
+    "items": [
+      {
+        "id": "cold-coffee-plain-cold-coffee",
+        "name": "Plain Cold Coffee",
+        "price": 60,
+        "featured": false
+      },
+      {
+        "id": "cold-coffee-chocolate-cold-coffee",
+        "name": "Chocolate Cold Coffee",
+        "price": 70,
+        "featured": false
+      },
+      {
+        "id": "cold-coffee-chapter-strong-coffee",
+        "name": "Chapter Strong Coffee",
+        "price": 75,
+        "featured": true
+      },
+      {
+        "id": "cold-coffee-cold-coffee-with-ice-cream",
+        "name": "Cold Coffee With Ice Cream",
+        "price": 70,
+        "featured": false
+      },
+      {
+        "id": "cold-coffee-zumbo-cold-coffee-w-ice-cream",
+        "name": "Zumbo Cold Coffee W/ Ice Cream",
+        "price": 110,
+        "featured": false
+      }
+    ]
+  },
+  {
+    "id": "thick-shakes",
+    "name": "Thick Shakes",
+    "items": [
+      {
+        "id": "thick-shakes-oreo-shake",
+        "name": "Oreo Shake",
+        "price": 75,
+        "featured": true
+      },
+      {
+        "id": "thick-shakes-kitkat-shake",
+        "name": "KitKat Shake",
+        "price": 75,
+        "featured": false
+      },
+      {
+        "id": "thick-shakes-strawberry-shake",
+        "name": "Strawberry Shake",
+        "price": 75,
+        "featured": false
+      },
+      {
+        "id": "thick-shakes-mango-shake",
+        "name": "Mango Shake",
+        "price": 80,
+        "featured": false
+      },
+      {
+        "id": "thick-shakes-chocolate-crush-shake",
+        "name": "Chocolate Crush Shake",
+        "price": 120,
+        "featured": false
+      }
+    ]
+  },
+  {
+    "id": "french-fries",
+    "name": "French Fries",
+    "items": [
+      {
+        "id": "french-fries-small-fries",
+        "name": "Small Fries",
+        "price": 30,
+        "featured": false
+      },
+      {
+        "id": "french-fries-large-fries",
+        "name": "Large Fries",
+        "price": 60,
+        "featured": false
+      },
+      {
+        "id": "french-fries-peri-peri-fries",
+        "name": "Peri Peri Fries",
+        "price": 50,
+        "featured": true
+      },
+      {
+        "id": "french-fries-masala-fries",
+        "name": "Masala Fries",
+        "price": 55,
+        "featured": false
+      },
+      {
+        "id": "french-fries-crickle-fries",
+        "name": "Crickle Fries",
+        "price": 60,
+        "featured": false
+      },
+      {
+        "id": "french-fries-mayonnaise-fries",
+        "name": "Mayonnaise Fries",
+        "price": 65,
+        "featured": false
+      }
+    ]
+  },
+  {
+    "id": "momos",
+    "name": "Steamed & Fried Momos",
+    "items": [
+      {
+        "id": "momos-veg-momos-small",
+        "name": "Veg Momos (Small)",
+        "price": 25,
+        "featured": false
+      },
+      {
+        "id": "momos-veg-momos-large",
+        "name": "Veg Momos (Large)",
+        "price": 45,
+        "featured": false
+      },
+      {
+        "id": "momos-paneer-momos",
+        "name": "Paneer Momos",
+        "price": 80,
+        "featured": false
+      },
+      {
+        "id": "momos-cheese-momos",
+        "name": "Cheese Momos",
+        "price": 85,
+        "featured": true
+      },
+      {
+        "id": "momos-kurkure-momos",
+        "name": "Kurkure Momos",
+        "price": 85,
+        "featured": false
+      }
+    ]
+  },
+  {
+    "id": "pizzas-bites",
+    "name": "Pizzas & Bites",
+    "items": [
+      {
+        "id": "pizzas-bites-regular-pizza",
+        "name": "Regular Pizza",
+        "price": 65,
+        "featured": false
+      },
+      {
+        "id": "pizzas-bites-tomato-pizza",
+        "name": "Tomato Pizza",
+        "price": 65,
+        "featured": false
+      },
+      {
+        "id": "pizzas-bites-onion-pizza",
+        "name": "Onion Pizza",
+        "price": 80,
+        "featured": false
+      },
+      {
+        "id": "pizzas-bites-chapter-special-pizza",
+        "name": "Chapter Special Pizza",
+        "price": 80,
+        "featured": true
+      },
+      {
+        "id": "pizzas-bites-cheese-loaded-pizza",
+        "name": "Cheese Loaded Pizza",
+        "price": 100,
+        "featured": false
+      },
+      {
+        "id": "pizzas-bites-pizza-pocket-pizza-finger",
+        "name": "Pizza Pocket / Pizza Finger",
+        "price": 80,
+        "featured": false
+      }
+    ]
+  },
+  {
+    "id": "chai-leaves-combos",
+    "name": "Chai Leaves & Specialty Combos",
+    "items": [
+      {
+        "id": "chai-leaves-combos-natural-herbal-tea",
+        "name": "Natural Herbal Tea",
+        "price": null,
+        "featured": false
+      },
+      {
+        "id": "chai-leaves-combos-herbal-masala-combo",
+        "name": "Herbal + Masala Combo",
+        "price": null,
+        "featured": false
+      },
+      {
+        "id": "chai-leaves-combos-chapter-special-combo",
+        "name": "Chapter Special Combo",
+        "price": null,
+        "featured": false
+      }
+    ]
+  },
+  {
+    "id": "quick-snacks",
+    "name": "Quick Snacks",
+    "items": [
+      {
+        "id": "quick-snacks-samosa",
+        "name": "Samosa",
+        "price": 25,
+        "featured": false
+      },
+      {
+        "id": "quick-snacks-cheese-ball",
+        "name": "Cheese Ball",
+        "price": 60,
+        "featured": false
+      },
+      {
+        "id": "quick-snacks-spring-roll-small-reg-lrg",
+        "name": "Spring Roll (Small / Reg / Lrg)",
+        "price": 35,
+        "featured": false
+      },
+      {
+        "id": "quick-snacks-nachos-with-chutney-sauce",
+        "name": "Nachos With Chutney / Sauce",
+        "price": 65,
+        "featured": false
+      },
+      {
+        "id": "quick-snacks-hara-bhara-kabab",
+        "name": "Hara Bhara Kabab",
+        "price": 75,
+        "featured": false
+      },
+      {
+        "id": "quick-snacks-herb-tikka-falafel-kabab",
+        "name": "Herb Tikka / Falafel Kabab",
+        "price": 90,
+        "featured": false
+      },
+      {
+        "id": "quick-snacks-potato-wedges",
+        "name": "Potato Wedges",
+        "price": 90,
+        "featured": false
+      },
+      {
+        "id": "quick-snacks-cheese-corn-nuggets",
+        "name": "Cheese Corn Nuggets",
+        "price": 100,
+        "featured": false
+      }
+    ]
+  },
+  {
+    "id": "patties-sandwiches",
+    "name": "Patties & Sandwiches",
+    "items": [
+      {
+        "id": "patties-sandwiches-aloo-patties",
+        "name": "Aloo Patties",
+        "price": 20,
+        "featured": false
+      },
+      {
+        "id": "patties-sandwiches-paneer-patties-aloo-masala",
+        "name": "Paneer Patties / Aloo Masala",
+        "price": 25,
+        "featured": false
+      },
+      {
+        "id": "patties-sandwiches-aloo-tandoori-patties",
+        "name": "Aloo Tandoori Patties",
+        "price": 40,
+        "featured": false
+      },
+      {
+        "id": "patties-sandwiches-chapter-special-aloo-patties",
+        "name": "Chapter Special Aloo Patties",
+        "price": 60,
+        "featured": false
+      },
+      {
+        "id": "patties-sandwiches-chapter-special-paneer-patties",
+        "name": "Chapter Special Paneer Patties",
+        "price": 80,
+        "featured": false
+      },
+      {
+        "id": "patties-sandwiches-plain-sandwich",
+        "name": "Plain Sandwich",
+        "price": 30,
+        "featured": false
+      },
+      {
+        "id": "patties-sandwiches-grill-sandwich-chapter-sandwich",
+        "name": "Grill Sandwich / Chapter Sandwich",
+        "price": 50,
+        "featured": false
+      },
+      {
+        "id": "patties-sandwiches-zumbo-cheese-sandwich",
+        "name": "Zumbo / Cheese Sandwich",
+        "price": 55,
+        "featured": false
+      }
+    ]
+  },
+  {
+    "id": "chaach-lassi-dahi",
+    "name": "Chaach, Lassi & Dahi",
+    "items": [
+      {
+        "id": "chaach-lassi-dahi-plain-chaach",
+        "name": "Plain Chaach",
+        "price": 20,
+        "featured": false
+      },
+      {
+        "id": "chaach-lassi-dahi-masala-chaach",
+        "name": "Masala Chaach",
+        "price": 25,
+        "featured": false
+      },
+      {
+        "id": "chaach-lassi-dahi-sweet-chaach",
+        "name": "Sweet Chaach",
+        "price": 30,
+        "featured": false
+      },
+      {
+        "id": "chaach-lassi-dahi-lassi-sweet-lassi",
+        "name": "Lassi / Sweet Lassi",
+        "price": 35,
+        "featured": false
+      },
+      {
+        "id": "chaach-lassi-dahi-dry-fruit-loaded-lassi",
+        "name": "Dry Fruit Loaded Lassi",
+        "price": 80,
+        "featured": false
+      },
+      {
+        "id": "chaach-lassi-dahi-natural-milk-sweet-milk-kesar",
+        "name": "Natural Milk / Sweet Milk / Kesar",
+        "price": null,
+        "featured": false
+      },
+      {
+        "id": "chaach-lassi-dahi-plain-masala-mix-veg-dahi",
+        "name": "Plain / Masala / Mix Veg Dahi",
+        "price": null,
+        "featured": false
+      }
+    ]
+  },
+  {
+    "id": "desserts-pastries",
+    "name": "Desserts & Pastries",
+    "items": [
+      {
+        "id": "desserts-pastries-pastries-butterscotch-choco-pineapple-black-forest",
+        "name": "Pastries (Butterscotch, Choco, Pineapple, Black Forest)",
+        "price": 30,
+        "featured": false
+      },
+      {
+        "id": "desserts-pastries-ice-cream-assorted-flavors",
+        "name": "Ice Cream (Assorted Flavors)",
+        "price": null,
+        "featured": false
+      },
+      {
+        "id": "desserts-pastries-gulab-jamun-rasgulla-rajbhog",
+        "name": "Gulab Jamun / Rasgulla / Rajbhog",
+        "price": null,
+        "featured": false
+      },
+      {
+        "id": "desserts-pastries-moong-dal-halwa",
+        "name": "Moong Dal Halwa",
+        "price": null,
+        "featured": false
+      },
+      {
+        "id": "desserts-pastries-brownie-with-ice-cream",
+        "name": "Brownie With Ice Cream",
+        "price": null,
+        "featured": false
+      }
+    ]
+  },
+  {
+    "id": "specialty-cakes",
+    "name": "Specialty Cakes",
+    "items": [
+      {
+        "id": "specialty-cakes-chocolate-truffle-cake",
+        "name": "Chocolate Truffle Cake",
+        "price": null,
+        "featured": false
+      },
+      {
+        "id": "specialty-cakes-strawberry-cake",
+        "name": "Strawberry Cake",
+        "price": null,
+        "featured": false
+      },
+      {
+        "id": "specialty-cakes-red-velvet-heart-red-velvet",
+        "name": "Red Velvet / Heart Red Velvet",
+        "price": null,
+        "featured": false
+      },
+      {
+        "id": "specialty-cakes-vanilla-cake",
+        "name": "Vanilla Cake",
+        "price": null,
+        "featured": false
+      },
+      {
+        "id": "specialty-cakes-butterscotch-cake",
+        "name": "Butterscotch Cake",
+        "price": null,
+        "featured": false
+      }
+    ]
+  },
+  {
+    "id": "cold-energy-drinks",
+    "name": "Cold & Energy Drinks",
+    "items": [
+      {
+        "id": "cold-energy-drinks-coca-cola",
+        "name": "Coca-Cola",
+        "price": 70,
+        "featured": false
+      },
+      {
+        "id": "cold-energy-drinks-thums-up",
+        "name": "Thums Up",
+        "price": 50,
+        "featured": false
+      },
+      {
+        "id": "cold-energy-drinks-sprite",
+        "name": "Sprite",
+        "price": 70,
+        "featured": false
+      },
+      {
+        "id": "cold-energy-drinks-slice-maaza",
+        "name": "Slice / Maaza",
+        "price": null,
+        "featured": false
+      },
+      {
+        "id": "cold-energy-drinks-energy-drinks-monster-red-bull-hell",
+        "name": "Energy Drinks (Monster, Red Bull, Hell)",
+        "price": null,
+        "featured": false
+      }
+    ]
+  }
+]

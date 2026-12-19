@@ -1,0 +1,816 @@
+{
+  "results": [
+    {
+      "passed": true,
+      "label": "desktop default category"
+    },
+    {
+      "passed": true,
+      "label": "Chai Chapter Specials: prices and entries"
+    },
+    {
+      "passed": true,
+      "label": "Chai Chapter Specials: one active showcase"
+    },
+    {
+      "passed": true,
+      "label": "Chai Chapter Specials: navbar clearance",
+      "details": {
+        "nav": 76,
+        "heading": 329,
+        "sidebar": 329
+      }
+    },
+    {
+      "passed": true,
+      "label": "Cold Coffee: prices and entries"
+    },
+    {
+      "passed": true,
+      "label": "Cold Coffee: one active showcase"
+    },
+    {
+      "passed": true,
+      "label": "Cold Coffee: navbar clearance",
+      "details": {
+        "nav": 76,
+        "heading": 329,
+        "sidebar": 329
+      }
+    },
+    {
+      "passed": true,
+      "label": "Thick Shakes: prices and entries"
+    },
+    {
+      "passed": true,
+      "label": "Thick Shakes: one active showcase"
+    },
+    {
+      "passed": true,
+      "label": "Thick Shakes: navbar clearance",
+      "details": {
+        "nav": 76,
+        "heading": 329,
+        "sidebar": 329
+      }
+    },
+    {
+      "passed": true,
+      "label": "French Fries: prices and entries"
+    },
+    {
+      "passed": true,
+      "label": "French Fries: one active showcase"
+    },
+    {
+      "passed": true,
+      "label": "French Fries: navbar clearance",
+      "details": {
+        "nav": 76,
+        "heading": 329,
+        "sidebar": 329
+      }
+    },
+    {
+      "passed": true,
+      "label": "Steamed & Fried Momos: prices and entries"
+    },
+    {
+      "passed": true,
+      "label": "Steamed & Fried Momos: one active showcase"
+    },
+    {
+      "passed": true,
+      "label": "Steamed & Fried Momos: navbar clearance",
+      "details": {
+        "nav": 76,
+        "heading": 329,
+        "sidebar": 329
+      }
+    },
+    {
+      "passed": true,
+      "label": "Pizzas & Bites: prices and entries"
+    },
+    {
+      "passed": true,
+      "label": "Pizzas & Bites: one active showcase"
+    },
+    {
+      "passed": true,
+      "label": "Pizzas & Bites: navbar clearance",
+      "details": {
+        "nav": 76,
+        "heading": 329,
+        "sidebar": 329
+      }
+    },
+    {
+      "passed": true,
+      "label": "Chai Leaves & Specialty Combos: prices and entries"
+    },
+    {
+      "passed": true,
+      "label": "Chai Leaves & Specialty Combos: one active showcase"
+    },
+    {
+      "passed": true,
+      "label": "Chai Leaves & Specialty Combos: navbar clearance",
+      "details": {
+        "nav": 76,
+        "heading": 329,
+        "sidebar": 329
+      }
+    },
+    {
+      "passed": true,
+      "label": "Quick Snacks: prices and entries"
+    },
+    {
+      "passed": true,
+      "label": "Quick Snacks: one active showcase"
+    },
+    {
+      "passed": true,
+      "label": "Quick Snacks: navbar clearance",
+      "details": {
+        "nav": 76,
+        "heading": 329,
+        "sidebar": 329
+      }
+    },
+    {
+      "passed": true,
+      "label": "Patties & Sandwiches: prices and entries"
+    },
+    {
+      "passed": true,
+      "label": "Patties & Sandwiches: one active showcase"
+    },
+    {
+      "passed": true,
+      "label": "Patties & Sandwiches: navbar clearance",
+      "details": {
+        "nav": 76,
+        "heading": 329,
+        "sidebar": 329
+      }
+    },
+    {
+      "passed": true,
+      "label": "Chaach, Lassi & Dahi: prices and entries"
+    },
+    {
+      "passed": true,
+      "label": "Chaach, Lassi & Dahi: one active showcase"
+    },
+    {
+      "passed": true,
+      "label": "Chaach, Lassi & Dahi: navbar clearance",
+      "details": {
+        "nav": 76,
+        "heading": 329,
+        "sidebar": 329
+      }
+    },
+    {
+      "passed": true,
+      "label": "Desserts & Pastries: prices and entries"
+    },
+    {
+      "passed": true,
+      "label": "Desserts & Pastries: one active showcase"
+    },
+    {
+      "passed": true,
+      "label": "Desserts & Pastries: navbar clearance",
+      "details": {
+        "nav": 76,
+        "heading": 329,
+        "sidebar": 329
+      }
+    },
+    {
+      "passed": true,
+      "label": "Specialty Cakes: prices and entries"
+    },
+    {
+      "passed": true,
+      "label": "Specialty Cakes: one active showcase"
+    },
+    {
+      "passed": true,
+      "label": "Specialty Cakes: navbar clearance",
+      "details": {
+        "nav": 76,
+        "heading": 329,
+        "sidebar": 329
+      }
+    },
+    {
+      "passed": true,
+      "label": "Cold & Energy Drinks: prices and entries"
+    },
+    {
+      "passed": true,
+      "label": "Cold & Energy Drinks: one active showcase"
+    },
+    {
+      "passed": true,
+      "label": "Cold & Energy Drinks: navbar clearance",
+      "details": {
+        "nav": 76,
+        "heading": 329,
+        "sidebar": 329
+      }
+    },
+    {
+      "passed": true,
+      "label": "sidebar selection from deep scroll aligns showcase below navbar",
+      "details": {
+        "nav": 76,
+        "heading": 95,
+        "sidebar": 95
+      }
+    },
+    {
+      "passed": true,
+      "label": "all product images decode",
+      "details": {
+        "decoded": 146,
+        "expected": 146
+      }
+    },
+    {
+      "passed": true,
+      "label": "search mango"
+    },
+    {
+      "passed": true,
+      "label": "search kitkat"
+    },
+    {
+      "passed": true,
+      "label": "search coffee"
+    },
+    {
+      "passed": true,
+      "label": "search cheese"
+    },
+    {
+      "passed": true,
+      "label": "search pizza"
+    },
+    {
+      "passed": true,
+      "label": "search unknown-qa"
+    },
+    {
+      "passed": true,
+      "label": "search empty state"
+    },
+    {
+      "passed": true,
+      "label": "clear search"
+    },
+    {
+      "passed": true,
+      "label": "category layout 1280×720",
+      "details": {
+        "width": 1280,
+        "client": 1272,
+        "page": 1272,
+        "categoryCount": 0,
+        "sidebar": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "product layout and clear navbar 1280×720",
+      "details": {
+        "width": 1272,
+        "client": 1272,
+        "columns": 4,
+        "overflow": false,
+        "cards": 8,
+        "nav": 76,
+        "heading": 323,
+        "sidebar": 323
+      }
+    },
+    {
+      "passed": true,
+      "label": "category layout 1366×768",
+      "details": {
+        "width": 1366,
+        "client": 1358,
+        "page": 1358,
+        "categoryCount": 0,
+        "sidebar": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "product layout and clear navbar 1366×768",
+      "details": {
+        "width": 1358,
+        "client": 1358,
+        "columns": 4,
+        "overflow": false,
+        "cards": 8,
+        "nav": 76,
+        "heading": 326,
+        "sidebar": 326
+      }
+    },
+    {
+      "passed": true,
+      "label": "category layout 1440×900",
+      "details": {
+        "width": 1440,
+        "client": 1432,
+        "page": 1432,
+        "categoryCount": 0,
+        "sidebar": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "product layout and clear navbar 1440×900",
+      "details": {
+        "width": 1432,
+        "client": 1432,
+        "columns": 4,
+        "overflow": false,
+        "cards": 8,
+        "nav": 76,
+        "heading": 329,
+        "sidebar": 329
+      }
+    },
+    {
+      "passed": true,
+      "label": "category layout 1536×864",
+      "details": {
+        "width": 1536,
+        "client": 1528,
+        "page": 1528,
+        "categoryCount": 0,
+        "sidebar": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "product layout and clear navbar 1536×864",
+      "details": {
+        "width": 1528,
+        "client": 1528,
+        "columns": 5,
+        "overflow": false,
+        "cards": 8,
+        "nav": 76,
+        "heading": 329,
+        "sidebar": 329
+      }
+    },
+    {
+      "passed": true,
+      "label": "category layout 1920×1080",
+      "details": {
+        "width": 1920,
+        "client": 1912,
+        "page": 1912,
+        "categoryCount": 0,
+        "sidebar": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "product layout and clear navbar 1920×1080",
+      "details": {
+        "width": 1912,
+        "client": 1912,
+        "columns": 5,
+        "overflow": false,
+        "cards": 8,
+        "nav": 76,
+        "heading": 329,
+        "sidebar": 329
+      }
+    },
+    {
+      "passed": true,
+      "label": "category layout 320×568",
+      "details": {
+        "width": 320,
+        "client": 320,
+        "page": 320,
+        "categoryCount": 13,
+        "sidebar": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "product layout and clear navbar 320×568",
+      "details": {
+        "width": 320,
+        "client": 320,
+        "columns": 1,
+        "overflow": false,
+        "cards": 8,
+        "nav": 72,
+        "heading": 145,
+        "sidebar": null
+      }
+    },
+    {
+      "passed": true,
+      "label": "category layout 360×800",
+      "details": {
+        "width": 360,
+        "client": 360,
+        "page": 360,
+        "categoryCount": 13,
+        "sidebar": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "product layout and clear navbar 360×800",
+      "details": {
+        "width": 360,
+        "client": 360,
+        "columns": 2,
+        "overflow": false,
+        "cards": 8,
+        "nav": 72,
+        "heading": 145,
+        "sidebar": null
+      }
+    },
+    {
+      "passed": true,
+      "label": "category layout 375×812",
+      "details": {
+        "width": 375,
+        "client": 375,
+        "page": 375,
+        "categoryCount": 13,
+        "sidebar": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "product layout and clear navbar 375×812",
+      "details": {
+        "width": 375,
+        "client": 375,
+        "columns": 2,
+        "overflow": false,
+        "cards": 8,
+        "nav": 72,
+        "heading": 145,
+        "sidebar": null
+      }
+    },
+    {
+      "passed": true,
+      "label": "category layout 390×844",
+      "details": {
+        "width": 390,
+        "client": 390,
+        "page": 390,
+        "categoryCount": 13,
+        "sidebar": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "product layout and clear navbar 390×844",
+      "details": {
+        "width": 390,
+        "client": 390,
+        "columns": 2,
+        "overflow": false,
+        "cards": 8,
+        "nav": 72,
+        "heading": 145,
+        "sidebar": null
+      }
+    },
+    {
+      "passed": true,
+      "label": "category layout 412×915",
+      "details": {
+        "width": 412,
+        "client": 412,
+        "page": 412,
+        "categoryCount": 13,
+        "sidebar": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "product layout and clear navbar 412×915",
+      "details": {
+        "width": 412,
+        "client": 412,
+        "columns": 2,
+        "overflow": false,
+        "cards": 8,
+        "nav": 72,
+        "heading": 145,
+        "sidebar": null
+      }
+    },
+    {
+      "passed": true,
+      "label": "category layout 430×932",
+      "details": {
+        "width": 430,
+        "client": 430,
+        "page": 430,
+        "categoryCount": 13,
+        "sidebar": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "product layout and clear navbar 430×932",
+      "details": {
+        "width": 430,
+        "client": 430,
+        "columns": 2,
+        "overflow": false,
+        "cards": 8,
+        "nav": 72,
+        "heading": 145,
+        "sidebar": null
+      }
+    },
+    {
+      "passed": true,
+      "label": "category layout 768×1024",
+      "details": {
+        "width": 768,
+        "client": 760,
+        "page": 760,
+        "categoryCount": 13,
+        "sidebar": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "product layout and clear navbar 768×1024",
+      "details": {
+        "width": 760,
+        "client": 760,
+        "columns": 3,
+        "overflow": false,
+        "cards": 8,
+        "nav": 76,
+        "heading": 149,
+        "sidebar": null
+      }
+    },
+    {
+      "passed": true,
+      "label": "category layout 820×1180",
+      "details": {
+        "width": 820,
+        "client": 812,
+        "page": 812,
+        "categoryCount": 13,
+        "sidebar": false
+      }
+    },
+    {
+      "passed": true,
+      "label": "product layout and clear navbar 820×1180",
+      "details": {
+        "width": 812,
+        "client": 812,
+        "columns": 3,
+        "overflow": false,
+        "cards": 8,
+        "nav": 76,
+        "heading": 149,
+        "sidebar": null
+      }
+    },
+    {
+      "passed": true,
+      "label": "category layout 1024×768",
+      "details": {
+        "width": 1024,
+        "client": 1016,
+        "page": 1016,
+        "categoryCount": 0,
+        "sidebar": true
+      }
+    },
+    {
+      "passed": true,
+      "label": "product layout and clear navbar 1024×768",
+      "details": {
+        "width": 1016,
+        "client": 1016,
+        "columns": 3,
+        "overflow": false,
+        "cards": 8,
+        "nav": 76,
+        "heading": 311,
+        "sidebar": 311
+      }
+    },
+    {
+      "passed": true,
+      "label": "mobile category selection"
+    },
+    {
+      "passed": true,
+      "label": "mobile category back scroll restore"
+    },
+    {
+      "passed": true,
+      "label": "native history forward"
+    },
+    {
+      "passed": true,
+      "label": "native history back"
+    },
+    {
+      "passed": true,
+      "label": "invalid direct link fallback"
+    },
+    {
+      "passed": true,
+      "label": "direct link"
+    },
+    {
+      "passed": true,
+      "label": "reduced motion"
+    },
+    {
+      "passed": true,
+      "label": "existing sidebar turntable resumes when reduced motion is disabled"
+    },
+    {
+      "passed": true,
+      "label": "chai-specials rotating without hover",
+      "details": [
+        "0% 0%",
+        "54.5454% 28.5714%",
+        "90.9091% 57.1429%",
+        "81.8182% 0%"
+      ]
+    },
+    {
+      "passed": true,
+      "label": "chai-specials independent changing steam",
+      "details": [
+        "0.456083",
+        "0.469604",
+        "0.515336",
+        "0.152051"
+      ]
+    },
+    {
+      "passed": true,
+      "label": "momos rotating without hover",
+      "details": [
+        "0% 0%",
+        "36.3636% 28.5714%",
+        "63.6364% 57.1429%",
+        "54.5454% 0%"
+      ]
+    },
+    {
+      "passed": true,
+      "label": "momos independent changing steam",
+      "details": [
+        "0.434571",
+        "0.480324",
+        "0.479101",
+        "0.223412"
+      ]
+    },
+    {
+      "passed": true,
+      "label": "pizzas-bites rotating without hover",
+      "details": [
+        "0% 0%",
+        "72.7273% 14.2857%",
+        "36.3636% 42.8571%",
+        "72.7273% 85.7143%"
+      ]
+    },
+    {
+      "passed": true,
+      "label": "specialty-cakes rotating without hover",
+      "details": [
+        "9.09091% 0%",
+        "81.8182% 14.2857%",
+        "45.4546% 42.8571%",
+        "81.8182% 85.7143%"
+      ]
+    },
+    {
+      "passed": true,
+      "label": "cold coffee perspective animation without steam"
+    },
+    {
+      "passed": true,
+      "label": "automatic morning theme"
+    },
+    {
+      "passed": true,
+      "label": "automatic day theme"
+    },
+    {
+      "passed": true,
+      "label": "automatic evening theme"
+    },
+    {
+      "passed": true,
+      "label": "automatic night theme"
+    },
+    {
+      "passed": true,
+      "label": "manual morning theme"
+    },
+    {
+      "passed": true,
+      "label": "manual day theme"
+    },
+    {
+      "passed": true,
+      "label": "manual evening theme"
+    },
+    {
+      "passed": true,
+      "label": "manual night theme"
+    },
+    {
+      "passed": true,
+      "label": "mobile automatic chai turntable"
+    },
+    {
+      "passed": true,
+      "label": "offscreen category animations pause"
+    },
+    {
+      "passed": true,
+      "label": "keyboard category selection"
+    },
+    {
+      "passed": true,
+      "label": "six homepage featured product-specific assets, pricing and links"
+    },
+    {
+      "passed": true,
+      "label": "homepage menu CTA"
+    },
+    {
+      "passed": true,
+      "label": "booking requires valid guest inputs"
+    },
+    {
+      "passed": true,
+      "label": "booking prepares WhatsApp URL (intercepted locally)"
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "performance": {
+    "paint": [
+      {
+        "name": "first-paint",
+        "startTime": 496
+      },
+      {
+        "name": "first-contentful-paint",
+        "startTime": 644
+      }
+    ],
+    "domContentLoaded": 405.30000001192093,
+    "menuResources": 13,
+    "menuBytes": 190354
+  },
+  "animatedPerformance": {
+    "paint": [
+      {
+        "name": "first-paint",
+        "startTime": 264
+      },
+      {
+        "name": "first-contentful-paint",
+        "startTime": 364
+      }
+    ],
+    "domContentLoaded": 231.5999999642372,
+    "menuResources": 14,
+    "menuBytes": 353476
+  }
+}

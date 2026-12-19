@@ -1,0 +1,320 @@
+{
+  "/images/courtyard-lights.webp": {
+    "width": 940,
+    "height": 1229,
+    "candidates": [
+      {
+        "src": "/images/courtyard-lights.webp",
+        "width": 940
+      }
+    ]
+  },
+  "/images/gallery/courtyard-after-dark.webp": {
+    "width": 1122,
+    "height": 1402,
+    "candidates": [
+      {
+        "src": "/images/responsive/courtyard-after-dark-384.webp",
+        "width": 384
+      },
+      {
+        "src": "/images/gallery/courtyard-after-dark.webp",
+        "width": 1122
+      }
+    ]
+  },
+  "/images/gallery/kiosk-front.webp": {
+    "width": 1086,
+    "height": 1448,
+    "candidates": [
+      {
+        "src": "/images/gallery/kiosk-front.webp",
+        "width": 1086
+      }
+    ]
+  },
+  "/images/gallery/kiosk-glow.webp": {
+    "width": 1086,
+    "height": 1448,
+    "candidates": [
+      {
+        "src": "/images/responsive/kiosk-glow-384.webp",
+        "width": 384
+      },
+      {
+        "src": "/images/gallery/kiosk-glow.webp",
+        "width": 1086
+      }
+    ]
+  },
+  "/images/gallery/patio-poster-wall.webp": {
+    "width": 941,
+    "height": 1672,
+    "candidates": [
+      {
+        "src": "/images/gallery/patio-poster-wall.webp",
+        "width": 941
+      }
+    ]
+  },
+  "/images/gallery/poster-wall-original.webp": {
+    "width": 1800,
+    "height": 1350,
+    "candidates": [
+      {
+        "src": "/images/responsive/poster-wall-original-384.webp",
+        "width": 384
+      },
+      {
+        "src": "/images/gallery/poster-wall-original.webp",
+        "width": 1800
+      }
+    ]
+  },
+  "/images/gallery/roadside-kiosk.webp": {
+    "width": 1086,
+    "height": 1448,
+    "candidates": [
+      {
+        "src": "/images/responsive/roadside-kiosk-384.webp",
+        "width": 384
+      },
+      {
+        "src": "/images/gallery/roadside-kiosk.webp",
+        "width": 1086
+      }
+    ]
+  },
+  "/images/gallery/rooftop-dusky.webp": {
+    "width": 941,
+    "height": 1672,
+    "candidates": [
+      {
+        "src": "/images/gallery/rooftop-dusky.webp",
+        "width": 941
+      }
+    ]
+  },
+  "/images/gallery/rooftop-garden.webp": {
+    "width": 941,
+    "height": 1672,
+    "candidates": [
+      {
+        "src": "/images/gallery/rooftop-garden.webp",
+        "width": 941
+      }
+    ]
+  },
+  "/images/gallery/rooftop-pergola.webp": {
+    "width": 941,
+    "height": 1672,
+    "candidates": [
+      {
+        "src": "/images/gallery/rooftop-pergola.webp",
+        "width": 941
+      }
+    ]
+  },
+  "/images/gallery/rooftop-rattan.webp": {
+    "width": 1672,
+    "height": 941,
+    "candidates": [
+      {
+        "src": "/images/responsive/rooftop-rattan-384.webp",
+        "width": 384
+      },
+      {
+        "src": "/images/responsive/rooftop-rattan-640.webp",
+        "width": 640
+      },
+      {
+        "src": "/images/gallery/rooftop-rattan.webp",
+        "width": 1672
+      }
+    ]
+  },
+  "/images/gallery/sign-night.webp": {
+    "width": 1086,
+    "height": 1448,
+    "candidates": [
+      {
+        "src": "/images/gallery/sign-night.webp",
+        "width": 1086
+      }
+    ]
+  },
+  "/images/gallery/vintage-cafe-wall.webp": {
+    "width": 1448,
+    "height": 1086,
+    "candidates": [
+      {
+        "src": "/images/responsive/vintage-cafe-wall-384.webp",
+        "width": 384
+      },
+      {
+        "src": "/images/gallery/vintage-cafe-wall.webp",
+        "width": 1448
+      }
+    ]
+  },
+  "/images/heritage-art-wall.webp": {
+    "width": 1229,
+    "height": 883,
+    "candidates": [
+      {
+        "src": "/images/responsive/heritage-art-wall-384.webp",
+        "width": 384
+      },
+      {
+        "src": "/images/heritage-art-wall.webp",
+        "width": 1229
+      }
+    ]
+  },
+  "/images/kiosk-angle-night.webp": {
+    "width": 940,
+    "height": 1101,
+    "candidates": [
+      {
+        "src": "/images/kiosk-angle-night.webp",
+        "width": 940
+      }
+    ]
+  },
+  "/images/kiosk-emblem.webp": {
+    "width": 960,
+    "height": 1075,
+    "candidates": [
+      {
+        "src": "/images/responsive/kiosk-emblem-96.webp",
+        "width": 96
+      },
+      {
+        "src": "/images/responsive/kiosk-emblem-192.webp",
+        "width": 192
+      },
+      {
+        "src": "/images/kiosk-emblem.webp",
+        "width": 960
+      }
+    ]
+  },
+  "/images/kiosk-front-bench.webp": {
+    "width": 902,
+    "height": 1229,
+    "candidates": [
+      {
+        "src": "/images/kiosk-front-bench.webp",
+        "width": 902
+      }
+    ]
+  },
+  "/images/kiosk-night-closeup.webp": {
+    "width": 960,
+    "height": 1280,
+    "candidates": [
+      {
+        "src": "/images/kiosk-night-closeup.webp",
+        "width": 960
+      }
+    ]
+  },
+  "/images/moonlight-totem.webp": {
+    "width": 960,
+    "height": 1280,
+    "candidates": [
+      {
+        "src": "/images/moonlight-totem.webp",
+        "width": 960
+      }
+    ]
+  },
+  "/images/neon-sign.webp": {
+    "width": 883,
+    "height": 563,
+    "candidates": [
+      {
+        "src": "/images/neon-sign.webp",
+        "width": 883
+      }
+    ]
+  },
+  "/images/palm-bulbs-totem.webp": {
+    "width": 864,
+    "height": 1024,
+    "candidates": [
+      {
+        "src": "/images/palm-bulbs-totem.webp",
+        "width": 864
+      }
+    ]
+  },
+  "/images/palm-kiosk-lights.webp": {
+    "width": 768,
+    "height": 1203,
+    "candidates": [
+      {
+        "src": "/images/palm-kiosk-lights.webp",
+        "width": 768
+      }
+    ]
+  },
+  "/images/patron-chai-portrait.webp": {
+    "width": 720,
+    "height": 1203,
+    "candidates": [
+      {
+        "src": "/images/patron-chai-portrait.webp",
+        "width": 720
+      }
+    ]
+  },
+  "/images/patron-kulhad-wide.webp": {
+    "width": 1075,
+    "height": 677,
+    "candidates": [
+      {
+        "src": "/images/patron-kulhad-wide.webp",
+        "width": 1075
+      }
+    ]
+  },
+  "/images/raju-neta-gold.webp": {
+    "width": 512,
+    "height": 512,
+    "candidates": [
+      {
+        "src": "/images/responsive/raju-neta-gold-96.webp",
+        "width": 96
+      },
+      {
+        "src": "/images/responsive/raju-neta-gold-192.webp",
+        "width": 192
+      },
+      {
+        "src": "/images/raju-neta-gold.webp",
+        "width": 512
+      }
+    ]
+  },
+  "/images/three-floor-facade.webp": {
+    "width": 720,
+    "height": 1280,
+    "candidates": [
+      {
+        "src": "/images/three-floor-facade.webp",
+        "width": 720
+      }
+    ]
+  },
+  "/images/totem-glow.webp": {
+    "width": 845,
+    "height": 1126,
+    "candidates": [
+      {
+        "src": "/images/totem-glow.webp",
+        "width": 845
+      }
+    ]
+  }
+}
