@@ -6,8 +6,8 @@ export const CAFE_INFO = {
   taglineSignature: 'Your Cup, Your Signature',
   taglineEnglish: 'A place to meet, a place to eat, a place to create memories.',
   crestSubtitle: 'Est. Sirsi Road • Jaipur',
-  phoneDisplay: '+91 90793 97186',
-  whatsappNumber: '919079397186',
+  phoneDisplay: '+91 63770 05465',
+  whatsappNumber: '916377005465',
   instagramHandle: '@chaichapter_',
   instagramUrl: 'https://www.instagram.com/chaichapter_/',
   addressLine1: 'WM7W+M6M, Sirsi Road',
@@ -23,6 +23,11 @@ export const CAFE_INFO = {
     'https://www.google.com/maps/place/Chai+chapter+Jaipur/@26.9142024,75.6955604,17z/data=!4m8!3m7!1s0x396c4d006df1d425:0xfd29e0ac9dda8cb0!8m2!3d26.9142024!4d75.6955604!9m1!1b1!16s%2Fg%2F11nvzgznb4',
   mapsEmbedUrl:
     'https://maps.google.com/maps?q=26.9142024%2C75.6955604&z=17&output=embed',
+  openingHours: {
+    dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+    opens: '07:00',
+    closes: '23:30',
+  },
   hours: [
     { label: 'Morning Brews & Breakfast', time: '07:00 AM – 12:00 PM' },
     { label: 'Afternoon Lounge & Bakery', time: '12:00 PM – 06:00 PM' },

@@ -97,7 +97,7 @@ function HeroSceneMedia({ scene, source, videoVariant, paused, allowVideo }: Her
         src={source.src}
         srcSet={source.srcSet}
         sizes={source.sizes}
-        alt=""
+        alt={scene.alt}
         width={source.width}
         height={source.height}
         fetchPriority="high"

@@ -46,7 +46,7 @@ export function MemoriesAndReviewsSection() {
                       <ResponsivePhoto
                         src={mem.image}
                         sizes={`(max-width: 639px) ${Math.ceil(85 * Math.max(1, photoAspect(mem.image) / (mem.format === 'portrait' ? .8 : 4 / 3)))}vw, (max-width: 1023px) ${Math.ceil(48 * Math.max(1, photoAspect(mem.image) / (mem.format === 'portrait' ? .8 : 4 / 3)))}vw, max(${mem.format === 'portrait' ? 280 : 570}px, ${Math.ceil(336 * photoAspect(mem.image))}px)`}
-                        alt={mem.title}
+                        alt={`${mem.title} at Chai Chapter Jaipur, ${mem.locationTag}`}
                         loading="lazy"
                         decoding="async"
                         style={{ objectPosition: mem.position }}

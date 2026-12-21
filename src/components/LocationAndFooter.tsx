@@ -80,7 +80,7 @@ export function LocationSection({ activePhase }: LocationSectionProps) {
               title="Chai Chapter Jaipur Location Map"
               src={CAFE_INFO.mapsEmbedUrl}
               loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
+              referrerPolicy="strict-origin-when-cross-origin"
               className={`h-full min-h-[364px] w-full rounded-2xl border-0 transition duration-500 ${
                 isDark ? 'grayscale contrast-125 invert-[0.88] hue-rotate-180' : 'saturate-95 contrast-105'
               }`}

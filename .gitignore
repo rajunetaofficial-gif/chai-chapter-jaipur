@@ -12,9 +12,13 @@ coverage/
 .env.*
 !.env.example
 !.env.*.example
+.dev.vars
+.dev.vars.*
+.wrangler/
 *.local
 .npmrc
 .secrets/
+.ssh/
 credentials.json
 *.pem
 *.key

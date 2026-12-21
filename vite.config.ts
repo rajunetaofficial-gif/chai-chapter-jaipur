@@ -1,8 +1,10 @@
-import { defineConfig, type Plugin } from 'vite';
+import { defineConfig, loadEnv, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import { fileURLToPath } from 'node:url';
 import { networkInterfaces } from 'node:os';
+import { siteSeo } from './scripts/site-seo';
+import { privateDevFiles, previewSecurityHeaders, siteSecurity } from './scripts/site-security';
 
 const mobileLink: Plugin = {
   name: 'chai-chapter-mobile-link',
@@ -30,14 +32,19 @@ const mobileLink: Plugin = {
   },
 };
 
-export default defineConfig({
-  plugins: [react(), tailwindcss(), mobileLink],
+export default defineConfig(({ mode }) => ({
+  plugins: [siteSecurity(), react(), tailwindcss(), mobileLink, siteSeo(loadEnv(mode, process.cwd(), ['SITE_URL', 'GOOGLE_SITE_VERIFICATION', 'BING_SITE_VERIFICATION']))],
   server: {
     host: true,
     port: 5186,
     strictPort: true,
+    allowedHosts: [],
+    cors: false,
+    fs: { strict: true, allow: [fileURLToPath(new URL('.', import.meta.url))], deny: privateDevFiles },
   },
+  preview: { headers: previewSecurityHeaders, cors: false, allowedHosts: [] },
   build: {
+    sourcemap: false,
     rollupOptions: {
       input: {
         home: fileURLToPath(new URL('./index.html', import.meta.url)),
@@ -47,4 +54,4 @@ export default defineConfig({
       },
     },
   },
-});
+}));

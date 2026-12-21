@@ -26,6 +26,18 @@ const FLOOR_OPTIONS = [
 ] as const;
 
 const OCCASIONS = ['Kitty Party', 'Birthday Party', 'Anniversary', 'Private Space', 'Others'] as const;
+const MAX_NAME_LENGTH = 80;
+const MAX_NOTES_LENGTH = 500;
+const MAX_PHONE_LENGTH = 17;
+
+function bookingText(value: string, maxLength: number) {
+  // Preserve international names and ordinary punctuation while preventing
+  // hidden control characters or extra lines from changing the request fields.
+  return Array.from(value.normalize('NFC')
+    .replace(/[\u0000-\u001f\u007f-\u009f\u202a-\u202e\u2066-\u2069]/g, ' ')
+    .replace(/\s+/gu, ' ')
+    .trim()).slice(0, maxLength).join('');
+}
 
 const TIME_OPTIONS = Array.from({ length: 48 }, (_, index) => {
   const totalMinutes = index * 30;
@@ -176,14 +188,17 @@ export function WhatsAppBookingSection({ selectedFloor, onFloorChange }: WhatsAp
   const dateLabel = dateOptions.find((option) => option.value === date)?.label ?? date;
   const timeMeta = TIME_OPTIONS.find((option) => option.value === timeSlot) ?? TIME_OPTIONS[40];
   const occasionLabel = occasion === 'Others' ? 'Other occasion' : occasion;
-  const cleanName = guestName.trim() || 'Your name';
-  const cleanPhone = phone.trim() || 'Mobile number';
+  const normalizedName = bookingText(guestName, MAX_NAME_LENGTH);
+  const normalizedPhone = bookingText(phone, MAX_PHONE_LENGTH).replace(/ /g, '');
+  const normalizedNotes = bookingText(notes, MAX_NOTES_LENGTH);
+  const cleanName = normalizedName || 'Your name';
+  const cleanPhone = bookingText(phone, MAX_PHONE_LENGTH) || 'Mobile number';
 
   const formattedMessage = useMemo(() => {
-    const messageName = guestName.trim() || 'Guest';
-    const messagePhone = phone.trim() || 'Not specified';
-    const messageOccasion = occasion === 'Others' ? `Other — ${notes.trim() || 'Details to be shared'}` : occasion;
-    const specialRequest = occasion !== 'Others' && notes.trim() ? `\n*Special request:* ${notes.trim()}` : '';
+    const messageName = normalizedName || 'Guest';
+    const messagePhone = normalizedPhone || 'Not specified';
+    const messageOccasion = occasion === 'Others' ? `Other — ${normalizedNotes || 'Details to be shared'}` : occasion;
+    const specialRequest = occasion !== 'Others' && normalizedNotes ? `\n*Special request:* ${normalizedNotes}` : '';
 
     return [
       `*CHAI CHAPTER · RESERVATION REQUEST*`,
@@ -198,7 +213,7 @@ export function WhatsAppBookingSection({ selectedFloor, onFloorChange }: WhatsAp
       `────────────────────`,
       `Please confirm availability for this reservation. Thank you.`,
     ].join('\n');
-  }, [dateLabel, floorMeta, guestName, guests, notes, occasion, phone, timeMeta]);
+  }, [dateLabel, floorMeta, guests, normalizedName, normalizedNotes, normalizedPhone, occasion, timeMeta]);
 
   const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
@@ -209,14 +224,38 @@ export function WhatsAppBookingSection({ selectedFloor, onFloorChange }: WhatsAp
       return;
     }
 
-    const whatsappUrl = `https://wa.me/${CAFE_INFO.whatsappNumber}?text=${encodeURIComponent(formattedMessage)}`;
+    if (normalizedName.length < 2 || /[<>]/.test(normalizedName)) {
+      form.querySelector<HTMLInputElement>('#guest-name')?.focus();
+      setStatusMessage('Please enter a valid guest name.');
+      return;
+    }
+    if (!/^(?:\+91)?[6-9]\d{9}$/.test(normalizedPhone)) {
+      form.querySelector<HTMLInputElement>('#guest-phone')?.focus();
+      setStatusMessage('Please enter a valid mobile number.');
+      return;
+    }
+    if (!FLOOR_OPTIONS.some(option => option.value === floor) ||
+        !dateOptions.some(option => option.value === date) || date < toLocalISODate() ||
+        !TIME_OPTIONS.some(option => option.value === timeSlot) || !OCCASIONS.includes(occasion) ||
+        !Number.isInteger(guests) || guests < 1 || guests > 40) {
+      setStatusMessage('Please choose valid reservation details before continuing.');
+      return;
+    }
+    if (occasion === 'Others' && normalizedNotes.length < 3) {
+      form.querySelector<HTMLTextAreaElement>('#special-notes')?.focus();
+      setStatusMessage('Please describe your occasion.');
+      return;
+    }
+
+    const whatsappUrl = new URL(`https://wa.me/${CAFE_INFO.whatsappNumber}`);
+    whatsappUrl.searchParams.set('text', formattedMessage);
     setStatusMessage('Opening WhatsApp with your reservation request…');
     const whatsappWindow = window.open('', '_blank');
     if (whatsappWindow) {
       whatsappWindow.opener = null;
-      whatsappWindow.location.href = whatsappUrl;
+      whatsappWindow.location.href = whatsappUrl.href;
     } else {
-      window.location.assign(whatsappUrl);
+      window.location.assign(whatsappUrl.href);
     }
   };
 
@@ -262,7 +301,7 @@ export function WhatsAppBookingSection({ selectedFloor, onFloorChange }: WhatsAp
                 <label htmlFor="guest-name" className="booking-label">Full name <span aria-hidden="true">*</span></label>
                 <div className="booking-input-shell">
                   <UserRound className="booking-field-icon" aria-hidden="true" />
-                  <input id="guest-name" name="guestName" type="text" required minLength={2} autoComplete="name" placeholder="Your name" value={guestName} onChange={(event) => setGuestName(event.target.value)} data-error="guest-name-error" aria-invalid="false" className="booking-control" />
+                  <input id="guest-name" name="guestName" type="text" required minLength={2} maxLength={MAX_NAME_LENGTH} autoComplete="name" placeholder="Your name" value={guestName} onChange={(event) => setGuestName(event.target.value.slice(0, MAX_NAME_LENGTH))} data-error="guest-name-error" aria-invalid="false" className="booking-control" />
                 </div>
                 <span id="guest-name-error" className="field-error items-center gap-1.5 text-xs text-red-500">Please enter at least 2 characters.</span>
               </div>
@@ -271,7 +310,7 @@ export function WhatsAppBookingSection({ selectedFloor, onFloorChange }: WhatsAp
                 <label htmlFor="guest-phone" className="booking-label"><span className="sm:hidden">Mobile number</span><span className="hidden sm:inline">WhatsApp / Mobile</span> <span aria-hidden="true">*</span></label>
                 <div className="booking-input-shell">
                   <Phone className="booking-field-icon" aria-hidden="true" />
-                  <input id="guest-phone" name="guestPhone" type="tel" required inputMode="numeric" autoComplete="tel" pattern="(?:[+]91[ ]?)?[6-9](?:[ ]?[0-9]){9}" maxLength={17} placeholder="9829012345" value={phone} onChange={(event) => setPhone(event.target.value)} data-error="guest-phone-error" aria-invalid="false" className="booking-control" />
+                  <input id="guest-phone" name="guestPhone" type="tel" required inputMode="numeric" autoComplete="tel" pattern="(?:[+]91[ ]?)?[6-9](?:[ ]?[0-9]){9}" maxLength={MAX_PHONE_LENGTH} placeholder="9829012345" value={phone} onChange={(event) => setPhone(event.target.value.slice(0, MAX_PHONE_LENGTH))} data-error="guest-phone-error" aria-invalid="false" className="booking-control" />
                 </div>
                 <span id="guest-phone-error" className="field-error items-center gap-1.5 text-xs text-red-500">Enter a valid 10-digit Indian number.</span>
               </div>
@@ -332,7 +371,7 @@ export function WhatsAppBookingSection({ selectedFloor, onFloorChange }: WhatsAp
                 </label>
                 <div className="booking-input-shell">
                   <NotebookPen className="booking-field-icon" aria-hidden="true" />
-                  <textarea id="special-notes" name="notes" rows={2} required={occasion === 'Others'} minLength={occasion === 'Others' ? 3 : undefined} placeholder={occasion === 'Others' ? 'Write your occasion or request…' : 'Cake, décor, preferred table…'} value={notes} onChange={(event) => setNotes(event.target.value)} data-error="booking-notes-error" aria-invalid="false" className="booking-control booking-notes" />
+                  <textarea id="special-notes" name="notes" rows={2} required={occasion === 'Others'} minLength={occasion === 'Others' ? 3 : undefined} maxLength={MAX_NOTES_LENGTH} placeholder={occasion === 'Others' ? 'Write your occasion or request…' : 'Cake, décor, preferred table…'} value={notes} onChange={(event) => setNotes(event.target.value.slice(0, MAX_NOTES_LENGTH))} data-error="booking-notes-error" aria-invalid="false" className="booking-control booking-notes" />
                 </div>
                 <span id="booking-notes-error" className="field-error items-center gap-1.5 text-xs text-red-500">Please describe your occasion.</span>
               </div>
@@ -361,7 +400,9 @@ export function WhatsAppBookingSection({ selectedFloor, onFloorChange }: WhatsAp
             <div id="booking-preview-content" className="booking-preview-content">
               <div className="flex items-center justify-between gap-3 border-b border-[var(--border-subtle)] pb-4">
                 <div className="flex min-w-0 items-center gap-3">
-                  <div className="booking-desk-avatar"><MessageCircle className="h-5 w-5" aria-hidden="true" /></div>
+                  <div className="booking-brand-emblem">
+                    <ResponsivePhoto src="/images/raju-neta-gold.webp" sizes="(max-width: 639px) 32px, 43px" alt="" className="h-full w-full object-contain" />
+                  </div>
                   <div className="min-w-0">
                     <p className="text-xs font-bold tracking-[0.08em] text-[var(--text-primary)] uppercase"><span className="sm:hidden">Booking desk</span><span className="hidden truncate sm:block">Chai Chapter Booking Desk</span></p>
                     <p className="text-xs font-medium text-[var(--accent)]">{CAFE_INFO.phoneDisplay}</p>
@@ -389,15 +430,15 @@ export function WhatsAppBookingSection({ selectedFloor, onFloorChange }: WhatsAp
                   <PreviewDetail label="Occasion" value={occasionLabel} icon={<PartyPopper className="h-4 w-4" />} />
                 </div>
 
-                {notes.trim() && (
-                  <div className="booking-preview-note"><NotebookPen className="h-4 w-4" aria-hidden="true" /><p><span>{occasion === 'Others' ? 'Occasion details' : 'Special note'}</span>{notes.trim()}</p></div>
+                {normalizedNotes && (
+                  <div className="booking-preview-note"><NotebookPen className="h-4 w-4" aria-hidden="true" /><p><span>{occasion === 'Others' ? 'Occasion details' : 'Special note'}</span>{normalizedNotes}</p></div>
                 )}
 
                 <div className="booking-preview-footer">
                   <div className="flex items-center gap-2">
-                    <span className="h-9 w-9 overflow-hidden rounded-full border border-[var(--border-subtle)]">
-                      <ResponsivePhoto src="/images/kiosk-emblem.webp" sizes="36px" alt="" className="h-full w-full object-cover" />
-                    </span>
+                    <div className="booking-brand-emblem">
+                      <ResponsivePhoto src="/images/raju-neta-gold.webp" sizes="(max-width: 639px) 32px, 43px" alt="" className="h-full w-full object-contain" />
+                    </div>
                     <div><strong>Chai Chapter Jaipur</strong><span>Sirsi Road · By Raju Neta</span></div>
                   </div>
                   <Sparkles className="h-4 w-4 text-[var(--accent)]" aria-hidden="true" />

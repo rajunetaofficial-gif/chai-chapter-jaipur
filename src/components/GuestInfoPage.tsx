@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import React, { type ReactNode } from 'react';
 import { ArrowLeft, ArrowRight, ChevronDown, MessageCircle, Phone } from 'lucide-react';
 import { CAFE_INFO } from '../data/cafeData';
 import { PAGE_PATHS, type SitePage } from '../sitePages';
@@ -7,10 +7,10 @@ const linkClass = 'font-semibold text-[var(--accent)] underline decoration-[var(
 const whatsappUrl = `https://wa.me/${CAFE_INFO.whatsappNumber}`;
 const phoneUrl = `tel:+${CAFE_INFO.whatsappNumber}`;
 
-const faqs: { question: string; answer: ReactNode }[] = [
+export const FAQS: { question: string; answer: ReactNode }[] = [
   {
     question: 'Where is Chai Chapter Jaipur located?',
-    answer: <>Find us at {CAFE_INFO.addressLine1}, {CAFE_INFO.addressLine2}. <a className={linkClass} href={CAFE_INFO.mapsQueryUrl} target="_blank" rel="noopener noreferrer">Get directions on Google Maps.</a></>,
+    answer: <React.Fragment>Find us at {CAFE_INFO.addressLine1}, {CAFE_INFO.addressLine2}. <a className={linkClass} href={CAFE_INFO.mapsQueryUrl} target="_blank" rel="noopener noreferrer">Get directions on Google Maps.</a></React.Fragment>,
   },
   {
     question: 'What are your opening hours?',
@@ -126,7 +126,7 @@ function PrivacyPolicy() {
 function FaqList() {
   return (
     <div className="space-y-3">
-      {faqs.map(({ question, answer }, index) => (
+      {FAQS.map(({ question, answer }, index) => (
         <details key={question} open={index === 0} className="group glass-luxury rounded-2xl">
           <summary className="flex min-h-[60px] cursor-pointer list-none items-center justify-between gap-4 rounded-2xl px-5 py-4 text-left font-semibold leading-relaxed text-[var(--text-primary)] transition hover:text-[var(--accent)] focus-visible:outline-2 focus-visible:outline-[var(--accent)] sm:px-6 [&::-webkit-details-marker]:hidden">
             <span>{question}</span>

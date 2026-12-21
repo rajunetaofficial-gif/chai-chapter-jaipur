@@ -117,9 +117,9 @@ export function OpeningCurtain({ onComplete }: OpeningCurtainProps) {
           />
         </div>
         <div className="intro-pour-brand">
-          <h1 className="intro-pour-title" aria-label="Chai Chapter Jaipur">
+          <div className="intro-pour-title" aria-label="Chai Chapter Jaipur">
             Chai Chapter <span>Jaipur</span>
-          </h1>
+          </div>
           <p className="intro-pour-signature">{CAFE_INFO.taglineSignature}</p>
         </div>
       </div>

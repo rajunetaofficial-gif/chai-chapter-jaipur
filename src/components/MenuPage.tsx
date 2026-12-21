@@ -48,12 +48,16 @@ function CategoryButton({ category, active, compact, onSelect }: {
   onSelect: (id: MenuCategoryId) => void;
 }) {
   return (
-    <button
-      type="button"
+    <a
+      href={categoryHref(category.id)}
       className={`menu-category-button${compact ? ' menu-category-button--sidebar' : ''}`}
       data-category={category.id}
-      aria-pressed={active}
-      onClick={() => onSelect(category.id)}
+      aria-current={active ? 'page' : undefined}
+      onClick={event => {
+        if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        onSelect(category.id);
+      }}
     >
       <AnimatedCategoryIcon category={category} active={active} compact={compact} />
       <span className="menu-category-text">
@@ -61,7 +65,7 @@ function CategoryButton({ category, active, compact, onSelect }: {
         <span className="menu-category-count">{category.items.length} items</span>
       </span>
       <ArrowUpRight className="menu-category-arrow" size={16} aria-hidden="true" />
-    </button>
+    </a>
   );
 }
 
@@ -161,7 +165,7 @@ export function MenuPage() {
     if (typeof action === 'number') {
       window.scrollTo({ top: action, behavior: 'instant' });
       if (showCategories && lastGridCategory.current) {
-        document.querySelector<HTMLButtonElement>(`.menu-category-grid [data-category="${lastGridCategory.current}"]`)?.focus({ preventScroll: true });
+        document.querySelector<HTMLAnchorElement>(`.menu-category-grid [data-category="${lastGridCategory.current}"]`)?.focus({ preventScroll: true });
       }
     } else if (action === 'detail') {
       scrollToDetail();
@@ -246,7 +250,7 @@ export function MenuPage() {
               <label htmlFor="menu-search" className="sr-only">Search the entire menu</label>
               <div className="menu-search">
                 <Search size={20} aria-hidden="true" />
-                <input ref={searchRef} id="menu-search" type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder="Search chai, pizza, momos…" autoComplete="off" />
+                <input ref={searchRef} id="menu-search" type="search" maxLength={120} value={query} onChange={event => setQuery(event.target.value.slice(0, 120))} placeholder="Search chai, pizza, momos…" autoComplete="off" />
                 {query && <button type="button" onClick={clearSearch} aria-label="Clear menu search"><X size={19} aria-hidden="true" /></button>}
               </div>
               <p className="menu-visual-note">{MENU_CATEGORIES.length} categories · {MENU_ITEMS.length} items · Illustrative food imagery</p>

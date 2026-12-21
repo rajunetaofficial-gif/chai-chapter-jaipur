@@ -182,7 +182,7 @@ export function GallerySection() {
                   <ResponsivePhoto
                     src={photo.src}
                     sizes={gallerySizes(photo.src, index, true)}
-                    alt={photo.title}
+                    alt={photo.caption}
                     className="gallery-mobile-image"
                   />
                   <span className="gallery-mobile-shade" aria-hidden="true" />
@@ -221,7 +221,7 @@ export function GallerySection() {
               transition={{ duration: 0.6, delay: (index % 4) * 0.055, ease: [0.22, 1, 0.36, 1] }}
               aria-label={`Open ${photo.title}`}
             >
-              <ResponsivePhoto src={photo.src} sizes={gallerySizes(photo.src, index, false)} alt={photo.title} />
+              <ResponsivePhoto src={photo.src} sizes={gallerySizes(photo.src, index, false)} alt={photo.caption} />
               <span className="gallery-editorial-shade" aria-hidden="true" />
               <span className="gallery-editorial-expand"><Expand className="h-4 w-4" aria-hidden="true" /></span>
               <span className="gallery-editorial-copy">
@@ -246,7 +246,7 @@ export function GallerySection() {
             </div>
 
             <div className="gallery-lightbox-media">
-              <img src={activePhoto.src} alt={activePhoto.title} />
+              <img src={activePhoto.src} alt={activePhoto.caption} />
               <button type="button" onClick={showPrev} aria-label="Previous photo" className="gallery-lightbox-prev"><ChevronLeft className="h-5 w-5" /></button>
               <button type="button" onClick={showNext} aria-label="Next photo" className="gallery-lightbox-next"><ChevronRight className="h-5 w-5" /></button>
             </div>
